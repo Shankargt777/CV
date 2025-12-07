@@ -1,0 +1,24 @@
+ body {
+    background-color:aqua;
+}
+h1 {
+    color:crimson;
+    text-align: center;
+}
+h2 {
+    color: darkred;
+    text-align: center;
+}
+h3{
+    color: burlywood;
+    text-align: center;
+}
+h4{
+    color: cadetblue;
+    text-align:center;
+}
+@media screen and (min-width:800px) {
+    body{
+        background-color:rgb(64, 224, 208);
+    }
+}
